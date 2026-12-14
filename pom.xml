@@ -69,7 +69,7 @@
   </developers>
 
   <properties>
-    <protobuf.version>4.36.2</protobuf.version>
+    <protobuf.version>4.37.0</protobuf.version>
     <vertx.version>5.2.4</vertx.version>
     <opentelemetry.version>1.68.0</opentelemetry.version>
     <opentelemetry.agent.version>2.34.0</opentelemetry.agent.version>
